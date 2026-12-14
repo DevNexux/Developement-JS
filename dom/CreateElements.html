@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #212121; color: aquamarine;">
+    <div class="parent">
+        <div class="day">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thursday</div>
+    </div>
+</body>
+<script>
+    const PARENT=document.querySelector('.parent')
+    console.log(PARENT);
+    console.log(PARENT.children);
+    console.log(PARENT.children[2]);
+    console.log(PARENT.children[2].innerHTML);
+    for(let i=0;i<PARENT.children.length;i++){
+        console.log(PARENT.children[i].innerHTML)
+    }
+    PARENT.children[2].style.color="orange"
+    console.log(PARENT.firstElementChild)
+    console.log(PARENT.childNodes)
+    
+</script>
+</html>
